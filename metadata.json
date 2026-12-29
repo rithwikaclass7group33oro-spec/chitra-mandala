@@ -1,0 +1,6 @@
+{
+  "name": "Chitra Mandala",
+  "description": "An interactive digital museum chronicling the history, legends, iconic films, technological evolution, and global journey of Telugu cinema from 1932 to 2026.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
